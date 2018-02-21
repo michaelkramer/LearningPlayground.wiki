@@ -5,6 +5,17 @@ Package location https://www.npmjs.com/package/distraught
 
 Check out the documentation for all the parts.
 
+
+# Important:
+This works best if you install `nodemon` first!
+
+### .env value required
+```
+# Key used to sign cookies
+SESSION_SECRET=12345567890
+```
+Distraught is a wrapper for `expressjs` it uses this `SESSION_SECRET` to encrypt the sessions.
+
 ## How to set this up HTTPServer
 
 ```
