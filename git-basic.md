@@ -10,3 +10,11 @@
   This is the commit command.
 4. `git push --set-upstream origin branch-name`
   This pushes your branch to the remote.
+
+
+#### Remove local branches that don't exist in the remote.
+1. `git remote prune origin`
+2. `git branch -vv | grep 'origin/.*: gone]' | awk '{print $1}' | xargs git branch -d`
+
+This website gives a good explanation of what this does.
+http://erikaybar.name/git-deleting-old-local-branches/
