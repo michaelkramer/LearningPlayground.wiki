@@ -1,6 +1,6 @@
 # Git commands that I keep forgetting
 
-#### Creating a branch
+### Creating a branch
 
 1. `git checkout -b branch-name`
   This will checkout a new branch with that name.
@@ -12,7 +12,7 @@
   This pushes your branch to the remote.
 
 
-#### Remove local branches that don't exist in the remote.
+### Remove local branches that don't exist in the remote.
 1. `git remote prune origin`
 2. `git branch -vv | grep 'origin/.*: gone]' | awk '{print $1}' | xargs git branch -d`
 
@@ -27,7 +27,7 @@ Lets say you created a group of files it started off small but has grown, so you
 git mv file new_location/file
 ```
 
-Why would you not just move it in the folder structure?
+**Why would you not just move it in the folder structure?**
 
 So, without git rm, one might do (this is Unix/OSX but the steps are similar in windows unless using cygwin terminal emulator and then u probably can):
 
