@@ -6,3 +6,4 @@ Welcome to the LearningPlayground wiki!
 * [Docker yml](docker)
 * [Adding in nodejs packages](nodejs-init)
 * [Transpile Scss to Css](gulp-scss)
+* [Free up disk space](Free-Up-Some-Disk-Space)
