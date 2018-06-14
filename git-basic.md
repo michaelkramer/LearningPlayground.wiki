@@ -14,7 +14,7 @@
 
 ### Remove local branches that don't exist in the remote.
 1. `git remote prune origin`
-2. `git branch -vv | grep 'origin/.*: gone]' | awk '{print $1}' | xargs git branch -d`
+2. `git fetch -p && for branch in `git branch -vv | grep ': gone]' | awk '{print $1}'`; do git branch -D $branch; done`
 
 This website gives a good explanation of what this does.
 http://erikaybar.name/git-deleting-old-local-branches/
