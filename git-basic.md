@@ -87,3 +87,9 @@ $ git status
 On branch master
 nothing to commit, working directory clean
 ```
+
+### Revert a single file
+
+```
+git checkout 97815003a489d9c66a5d5866c1eba25de0575e9e -- crons.js
+```
